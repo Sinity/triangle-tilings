@@ -1,5 +1,7 @@
 # Every triangle twice
 
+**This repository has moved to [tilings](https://github.com/Sinity/tilings), folder [`papers/triangles`](https://github.com/Sinity/tilings/tree/main/papers/triangles), with its history.** New versions of the paper and of the Lean proofs appear only there. This repository stays readable but is no longer maintained.
+
 [Paper (PDF)](paper/triangles.pdf) · [Statements: `TrianglesCheck.lean`](TrianglesCheck.lean) · [Proof](Triangles/) · [Hexagon 2612.06327](https://hexagonmath.org/2612.06327) · [Diderot](https://projectdiderot.com/papers/02f22363-e239-4d5f-9160-03c5624df682)
 
 The plane can be tiled with exactly one square of each side 1, 2, 3, … For equilateral triangles this is impossible: some side must occur at least twice, by theorems of [Pach and Tardos](https://arxiv.org/abs/1805.08840) and of Richter and Wirth. Two copies are enough, and many sides need only one.
@@ -45,8 +47,6 @@ Lean and Mathlib are pinned at 4.37.1. The project [One square of each size](htt
 
 ## Changes
 
-Diderot has version 6 of the paper, Hexagon version 2 until version 6 appears there.
-
 Version 6 (23 December 2026): Section 4 credits the graph of a tiling, its harmonic height and the relation between energy and area to Kenyon, whose paper we had known only from summaries. The results and proofs are the same.
 
 Version 5 (23 December 2026): new Section 4. One triangle of each side 1, 2, 3, … and finitely many further ones never tile the plane. More generally, if every side is used and none more than M times, infinitely many sides are repeated. Written proof, not in Lean.
@@ -61,7 +61,7 @@ Version 2 (23 December 2026): Theorems 3 and 4 and Lemma 6 are now verified in L
 
 - [One square of each size](https://github.com/Sinity/one-square-of-each-size): one square of each side 1, 2, 3, … tiles a quarter-plane and a half-plane.
 - [More tilings by different squares](https://github.com/Sinity/more-square-tilings): unbounded regions, prescribed multiplicities, surfaces, and the squares 1, …, *n* in a small square.
-- [The small squares cannot stay together](https://github.com/Sinity/connected-squares): in no tiling of the plane by different squares are the squares 1, …, *n* connected for all *n* ≤ 25 at once.
+- [The small squares cannot stay together](https://github.com/Sinity/connected-squares): in no tiling of the plane by different squares are the squares 1, …, *n* connected for all *n* ≤ 19 at once; for all *n* ≤ 18 there is one.
 - [Consecutive squares in disjoint rectangles](https://github.com/Sinity/consecutive-squares): for every large *n* the squares 1, …, *n* can be split into at least two groups, each of at least two squares that tile a rectangle.
 - [Odd tiles in a perfect squared square](https://github.com/Sinity/odd-tiles): if the sides have gcd 1, at least eight tiles are odd, and at least nine if the side of the square is odd.
 - [The tile gcd of perfect squared squares](https://github.com/Sinity/tile-gcd): deleting up to seven tiles never changes the gcd of the sides.
